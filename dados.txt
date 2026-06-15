@@ -1,0 +1,30 @@
+
+========================================
+Data do Cadastro: 15/06/2026 17:20:19
+Nome: Joao
+Sobrenome: ribeiro
+Sexo: M
+Nome Social: 
+Identidade de Gênero: 
+Data de Nascimento: 2008-05-15
+CPF: 16095056624
+Rua: aprigio ribeiro oliveira
+Bairro: fernao dias
+Cidade: bh
+Estado: mg
+========================================
+
+========================================
+Data do Cadastro: 15/06/2026 17:21:21
+Nome: ana clara
+Sobrenome: almeida
+Sexo: F
+Nome Social: 
+Identidade de Gênero: 
+Data de Nascimento: 3000-06-24
+CPF: 99966677758
+Rua: santo estevao 
+Bairro: sao marcos
+Cidade: bh
+Estado: mg
+========================================
